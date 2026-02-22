@@ -48,6 +48,9 @@ A hands-on collection of Jupyter notebooks that demonstrate core supervised and 
 - [14 Outlier Detection](14%20Outlier%20Detection)
   - [Outlier Detection using Z-Score.ipynb](14%20Outlier%20Detection/Outlier%20Detection%20using%20Z-Score.ipynb)
   - [insurance.csv](14%20Outlier%20Detection/insurance.csv)
+- [15 KNN Imputer](15%20KNN%20Imputer)
+  - [KNNImputer.ipynb](15%20KNN%20Imputer/KNNImputer.ipynb)
+
 
 ## Quick start
 
